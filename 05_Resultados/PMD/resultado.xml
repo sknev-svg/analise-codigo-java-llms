@@ -1,0 +1,640 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd xmlns="http://pmd.sourceforge.net/report/2.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pmd.sourceforge.net/report/2.0.0 https://pmd.github.io/schema/report_2_0_0.xsd" version="7.10.0" timestamp="2026-11-28T21:00:27.200">
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF01/Clock.java">
+<violation beginline="26" endline="26" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="Clock" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF02/School.java">
+<violation beginline="9" endline="9" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="School" method="enroll" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'enroll(String, int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="27" endline="27" begincolumn="25" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="School" method="getStudents" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'getStudents()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF03/HighScores.java">
+<violation beginline="6" endline="6" begincolumn="12" endcolumn="22" rule="CognitiveComplexity" ruleset="Design" class="HighScores" method="HighScores" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'HighScores(List&lt;Integer&gt;)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF04/Robot.java">
+<violation beginline="17" endline="17" begincolumn="17" endcolumn="24" rule="CognitiveComplexity" ruleset="Design" class="Robot" method="execute" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'execute(String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+<violation beginline="31" endline="31" begincolumn="18" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="Robot" method="advance" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'advance()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF05/CircularBuffer.java">
+<violation beginline="9" endline="9" begincolumn="12" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="CircularBuffer" method="CircularBuffer" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'CircularBuffer(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="18" endline="18" begincolumn="17" endcolumn="22" rule="CognitiveComplexity" ruleset="Design" class="CircularBuffer" method="write" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'write(T)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="29" endline="29" begincolumn="14" endcolumn="18" rule="CognitiveComplexity" ruleset="Design" class="CircularBuffer" method="read" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'read()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="42" endline="42" begincolumn="17" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="CircularBuffer" method="overwrite" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'overwrite(T)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF07/IntegerSet.java">
+<violation beginline="6" endline="6" begincolumn="12" endcolumn="22" rule="CognitiveComplexity" ruleset="Design" class="IntegerSet" method="IntegerSet" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'IntegerSet(int[])' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="58" endline="58" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="IntegerSet" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF08/Triangle.java">
+<violation beginline="12" endline="12" begincolumn="21" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="Triangle" method="isValid" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isValid()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="22" endline="22" begincolumn="20" endcolumn="33" rule="CognitiveComplexity" ruleset="Design" class="Triangle" method="isEquilateral" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isEquilateral()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="26" endline="26" begincolumn="20" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="Triangle" method="isIsosceles" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isIsosceles()' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="30" endline="30" begincolumn="20" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="Triangle" method="isScalene" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isScalene()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF09/Allergies.java">
+<violation beginline="23" endline="23" begincolumn="12" endcolumn="21" rule="CognitiveComplexity" ruleset="Design" class="Allergies" method="Allergies" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'Allergies(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="35" endline="35" begincolumn="27" endcolumn="39" rule="CognitiveComplexity" ruleset="Design" class="Allergies" method="getAllergies" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'getAllergies()' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF10/BankAccount.java">
+<violation beginline="5" endline="5" begincolumn="30" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="BankAccount" method="open" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'open()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="27" endline="27" begincolumn="30" endcolumn="38" rule="CognitiveComplexity" ruleset="Design" class="BankAccount" method="withdraw" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'withdraw(long)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="44" endline="44" begincolumn="18" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="BankAccount" method="requireActive" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'requireActive()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="51" endline="51" begincolumn="18" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="BankAccount" method="requireNonNegative" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'requireNonNegative(long)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF11/BinarySearchTree.java">
+<violation beginline="16" endline="16" begincolumn="17" endcolumn="23" rule="CognitiveComplexity" ruleset="Design" class="BinarySearchTree" method="insert" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'insert(int)' has a cognitive complexity of 11, current threshold is 1
+</violation>
+<violation beginline="43" endline="43" begincolumn="20" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="BinarySearchTree" method="contains" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'contains(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+<violation beginline="58" endline="58" begincolumn="26" endcolumn="41" rule="CognitiveComplexity" ruleset="Design" class="BinarySearchTree" method="getSortedValues" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'getSortedValues()' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF12/Matrix.java">
+<violation beginline="6" endline="6" begincolumn="12" endcolumn="18" rule="CognitiveComplexity" ruleset="Design" class="Matrix" method="Matrix" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'Matrix(String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+<violation beginline="28" endline="28" begincolumn="18" endcolumn="27" rule="CognitiveComplexity" ruleset="Design" class="Matrix" method="getColumn" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'getColumn(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF13/SecretHandshake.java">
+<violation beginline="4" endline="4" begincolumn="25" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="SecretHandshake" method="getCommands" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'getCommands(int)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF14/PhoneNumber.java">
+<violation beginline="2" endline="2" begincolumn="19" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="PhoneNumber" method="normalize" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'normalize(String)' has a cognitive complexity of 9, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF15/RomanNumerals.java">
+<violation beginline="12" endline="12" begincolumn="19" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="RomanNumerals" method="convert" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'convert(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF16/MatchingBrackets.java">
+<violation beginline="5" endline="5" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="MatchingBrackets" method="isBalanced" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isBalanced(String)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF17/IsbnVerifier.java">
+<violation beginline="2" endline="2" begincolumn="20" endcolumn="27" rule="CognitiveComplexity" ruleset="Design" class="IsbnVerifier" method="isValid" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isValid(String)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF18/Pangram.java">
+<violation beginline="2" endline="2" begincolumn="20" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="Pangram" method="isPangram" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isPangram(String)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF19/Isogram.java">
+<violation beginline="2" endline="2" begincolumn="20" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="Isogram" method="isIsogram" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isIsogram(String)' has a cognitive complexity of 12, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF20/DifferenceOfSquares.java">
+<violation beginline="6" endline="6" begincolumn="12" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="DifferenceOfSquares" method="DifferenceOfSquares" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'DifferenceOfSquares(long)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF21/Grains.java">
+<violation beginline="4" endline="4" begincolumn="23" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="Grains" method="grainsOnSquare" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'grainsOnSquare(int)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF22/PerfectNumbers.java">
+<violation beginline="6" endline="6" begincolumn="27" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="PerfectNumbers" method="classify" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'classify(int)' has a cognitive complexity of 10, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF23/PrimeFactors.java">
+<violation beginline="5" endline="5" begincolumn="23" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="PrimeFactors" method="calculate" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'calculate(long)' has a cognitive complexity of 6, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF24/Raindrops.java">
+<violation beginline="2" endline="2" begincolumn="19" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="Raindrops" method="convert" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'convert(int)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF25/RunLengthEncoding.java">
+<violation beginline="2" endline="2" begincolumn="19" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="RunLengthEncoding" method="encode" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'encode(String)' has a cognitive complexity of 9, current threshold is 1
+</violation>
+<violation beginline="27" endline="27" begincolumn="19" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="RunLengthEncoding" method="decode" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'decode(String)' has a cognitive complexity of 12, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF26/Series.java">
+<violation beginline="11" endline="11" begincolumn="25" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="Series" method="slices" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'slices(int)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF27/SumOfMultiples.java">
+<violation beginline="2" endline="2" begincolumn="17" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="SumOfMultiples" method="calculate" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'calculate(int[], int)' has a cognitive complexity of 11, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF28/NucleotideCount.java">
+<violation beginline="5" endline="5" begincolumn="36" endcolumn="41" rule="CognitiveComplexity" ruleset="Design" class="NucleotideCount" method="count" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'count(String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF29/RnaTranscription.java">
+<violation beginline="2" endline="2" begincolumn="19" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="RnaTranscription" method="transcribe" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'transcribe(String)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/ChatGPT/RF30/Darts.java">
+<violation beginline="2" endline="2" begincolumn="16" endcolumn="21" rule="CognitiveComplexity" ruleset="Design" class="Darts" method="score" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'score(double, double)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF01/Relogio24h.java">
+<violation beginline="35" endline="35" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="Relogio24h" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF02/Escola.java">
+<violation beginline="15" endline="15" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="Escola" method="matricular" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'matricular(String, int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="24" endline="24" begincolumn="25" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="Escola" method="nomesDaSerie" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'nomesDaSerie(int)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF03/PlacarJogador.java">
+<violation beginline="9" endline="9" begincolumn="12" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="PlacarJogador" method="PlacarJogador" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'PlacarJogador(List&lt;Integer&gt;)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF04/SimuladorRobo.java">
+<violation beginline="16" endline="16" begincolumn="17" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="SimuladorRobo" method="executar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'executar(String)' has a cognitive complexity of 6, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF05/BufferCircular.java">
+<violation beginline="8" endline="8" begincolumn="12" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="BufferCircular" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'BufferCircular(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="15" endline="15" begincolumn="17" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="escrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'escrever(T)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="24" endline="24" begincolumn="14" endcolumn="17" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="ler" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ler()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="35" endline="35" begincolumn="17" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="sobrescrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'sobrescrever(T)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF06/IdadePlanetaria.java">
+<violation beginline="31" endline="31" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="IdadePlanetaria" method="idadeEmAnos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'idadeEmAnos(long, Planeta)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="41" endline="41" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="IdadePlanetaria" method="idadeEmAnos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'idadeEmAnos(long, String)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF07/ConjuntoInteiros.java">
+<violation beginline="11" endline="11" begincolumn="12" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="ConjuntoInteiros" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConjuntoInteiros(int[])' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="41" endline="41" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="disjuntoDe" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'disjuntoDe(ConjuntoInteiros)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+<violation beginline="75" endline="75" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF08/ClassificacaoTriangulo.java">
+<violation beginline="5" endline="5" begincolumn="28" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="ClassificacaoTriangulo" method="valido" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'valido(double, double, double)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+<violation beginline="15" endline="15" begincolumn="27" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="ClassificacaoTriangulo" method="equilatero" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equilatero(double, double, double)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="19" endline="19" begincolumn="27" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="ClassificacaoTriangulo" method="isosceles" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'isosceles(double, double, double)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="23" endline="23" begincolumn="27" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="ClassificacaoTriangulo" method="escaleno" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'escaleno(double, double, double)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF09/ConsultaAlergias.java">
+<violation beginline="30" endline="30" begincolumn="12" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="ConsultaAlergias" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConsultaAlergias(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="37" endline="37" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="temAlergia" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'temAlergia(Alergeno)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="44" endline="44" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="temAlergia" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'temAlergia(String)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="59" endline="59" begincolumn="27" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="itens" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'itens()' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF10/ContaBancaria.java">
+<violation beginline="8" endline="8" begincolumn="30" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="ContaBancaria" method="abrir" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'abrir()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="28" endline="28" begincolumn="30" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="ContaBancaria" method="sacar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'sacar(BigDecimal)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="46" endline="46" begincolumn="18" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="ContaBancaria" method="verificarAtiva" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'verificarAtiva()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="52" endline="52" begincolumn="25" endcolumn="41" rule="CognitiveComplexity" ruleset="Design" class="ContaBancaria" method="verificarQuantia" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'verificarQuantia(BigDecimal)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF11/ArvoreBinariaBusca.java">
+<violation beginline="19" endline="19" begincolumn="17" endcolumn="24" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="inserir" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'inserir(int)' has a cognitive complexity of 11, current threshold is 1
+</violation>
+<violation beginline="43" endline="43" begincolumn="17" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="inserirTodos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'inserirTodos(int[])' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="49" endline="49" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="contem" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'contem(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+<violation beginline="60" endline="60" begincolumn="26" endcolumn="33" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="emOrdem" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'emOrdem()' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF12/MatrizTexto.java">
+<violation beginline="8" endline="8" begincolumn="12" endcolumn="23" rule="CognitiveComplexity" ruleset="Design" class="MatrizTexto" method="MatrizTexto" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'MatrizTexto(String)' has a cognitive complexity of 9, current threshold is 1
+</violation>
+<violation beginline="35" endline="35" begincolumn="26" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="MatrizTexto" method="linha" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'linha(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="44" endline="44" begincolumn="26" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="MatrizTexto" method="coluna" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'coluna(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF13/SequenciaGestos.java">
+<violation beginline="11" endline="11" begincolumn="32" endcolumn="38" rule="CognitiveComplexity" ruleset="Design" class="SequenciaGestos" method="gestos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'gestos(int)' has a cognitive complexity of 6, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF14/TelefoneNanp.java">
+<violation beginline="5" endline="5" begincolumn="26" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="TelefoneNanp" method="normalizar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'normalizar(String)' has a cognitive complexity of 22, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF15/NumeracaoRomana.java">
+<violation beginline="8" endline="8" begincolumn="26" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="NumeracaoRomana" method="converter" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'converter(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF16/DelimitadoresBalanceados.java">
+<violation beginline="9" endline="9" begincolumn="27" endcolumn="41" rule="CognitiveComplexity" ruleset="Design" class="DelimitadoresBalanceados" method="estaBalanceado" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'estaBalanceado(String)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF17/VerificadorIsbn10.java">
+<violation beginline="5" endline="5" begincolumn="27" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="VerificadorIsbn10" method="ehValido" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehValido(String)' has a cognitive complexity of 9, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF18/DetectorPangrama.java">
+<violation beginline="7" endline="7" begincolumn="27" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="DetectorPangrama" method="ehPangrama" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehPangrama(String)' has a cognitive complexity of 12, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF19/DetectorIsograma.java">
+<violation beginline="9" endline="9" begincolumn="27" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="DetectorIsograma" method="ehIsograma" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehIsograma(String)' has a cognitive complexity of 9, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF20/DiferencaQuadrados.java">
+<violation beginline="7" endline="7" begincolumn="25" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="DiferencaQuadrados" method="validar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'validar(long)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF21/GraosTabuleiro.java">
+<violation beginline="9" endline="9" begincolumn="30" endcolumn="41" rule="CognitiveComplexity" ruleset="Design" class="GraosTabuleiro" method="graosNaCasa" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'graosNaCasa(int)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF22/ClassificacaoNumero.java">
+<violation beginline="7" endline="7" begincolumn="33" endcolumn="44" rule="CognitiveComplexity" ruleset="Design" class="ClassificacaoNumero" method="classificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'classificar(long)' has a cognitive complexity of 13, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF23/FatoracaoPrima.java">
+<violation beginline="8" endline="8" begincolumn="30" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="FatoracaoPrima" method="fatores" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'fatores(long)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF24/SonsDivisibilidade.java">
+<violation beginline="5" endline="5" begincolumn="26" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="SonsDivisibilidade" method="converter" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'converter(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF25/CodificacaoRepeticoes.java">
+<violation beginline="7" endline="7" begincolumn="28" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="ehDigito" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehDigito(char)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="11" endline="11" begincolumn="26" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="codificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'codificar(String)' has a cognitive complexity of 8, current threshold is 1
+</violation>
+<violation beginline="35" endline="35" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="decodificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'decodificar(String)' has a cognitive complexity of 14, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF26/SubcadeiasDigitos.java">
+<violation beginline="8" endline="8" begincolumn="32" endcolumn="42" rule="CognitiveComplexity" ruleset="Design" class="SubcadeiasDigitos" method="subcadeias" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'subcadeias(String, int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF27/SomaMultiplos.java">
+<violation beginline="7" endline="7" begincolumn="24" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="SomaMultiplos" method="somar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'somar(List&lt;Integer&gt;, int)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+<violation beginline="22" endline="22" begincolumn="24" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="SomaMultiplos" method="somar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'somar(int[], int)' has a cognitive complexity of 16, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF28/ContagemNucleotideos.java">
+<violation beginline="8" endline="8" begincolumn="43" endcolumn="49" rule="CognitiveComplexity" ruleset="Design" class="ContagemNucleotideos" method="contar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'contar(String)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF29/TranscricaoRna.java">
+<violation beginline="5" endline="5" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="TranscricaoRna" method="transcrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'transcrever(String)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Claude/RF30/PontuacaoDardos.java">
+<violation beginline="5" endline="5" begincolumn="23" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="PontuacaoDardos" method="pontuar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'pontuar(double, double)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF01/Relogio24Horas.java">
+<violation beginline="37" endline="37" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="Relogio24Horas" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF02/MatriculaPorSerie.java">
+<violation beginline="19" endline="19" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="MatriculaPorSerie" method="matricular" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'matricular(String, int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="28" endline="28" begincolumn="25" endcolumn="39" rule="CognitiveComplexity" ruleset="Design" class="MatriculaPorSerie" method="listarPorSerie" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'listarPorSerie(int)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="38" endline="38" begincolumn="32" endcolumn="43" rule="CognitiveComplexity" ruleset="Design" class="MatriculaPorSerie" method="listarGeral" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'listarGeral()' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF03/PlacarJogador.java">
+<violation beginline="10" endline="10" begincolumn="12" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="PlacarJogador" method="PlacarJogador" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'PlacarJogador(List&lt;Integer&gt;)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF04/SimuladorRobo.java">
+<violation beginline="39" endline="39" begincolumn="17" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="SimuladorRobo" method="executar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'executar(String)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF05/BufferCircular.java">
+<violation beginline="10" endline="10" begincolumn="12" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="BufferCircular" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'BufferCircular(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="20" endline="20" begincolumn="17" endcolumn="25" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="escrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'escrever(T)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="29" endline="29" begincolumn="17" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="sobrescrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'sobrescrever(T)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="40" endline="40" begincolumn="14" endcolumn="17" rule="CognitiveComplexity" ruleset="Design" class="BufferCircular" method="ler" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ler()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF06/IdadePlanetaria.java">
+<violation beginline="22" endline="22" begincolumn="19" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="IdadePlanetaria" method="calcularIdade" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'calcularIdade(double, String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF07/ConjuntoInteiros.java">
+<violation beginline="14" endline="14" begincolumn="12" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="ConjuntoInteiros" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConjuntoInteiros(Collection&lt;Integer&gt;)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="23" endline="23" begincolumn="12" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="ConjuntoInteiros" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConjuntoInteiros(int[])' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="79" endline="79" begincolumn="20" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="ConjuntoInteiros" method="equals" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'equals(Object)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF08/ClassificadorTriangulo.java">
+<violation beginline="14" endline="14" begincolumn="21" endcolumn="38" rule="CognitiveComplexity" ruleset="Design" class="ClassificadorTriangulo" method="verificarValidade" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'verificarValidade(double, double, double)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+<violation beginline="25" endline="25" begincolumn="20" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="ClassificadorTriangulo" method="ehEquilatero" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehEquilatero()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="29" endline="29" begincolumn="20" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="ClassificadorTriangulo" method="ehIsosceles" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehIsosceles()' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="33" endline="33" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="ClassificadorTriangulo" method="ehEscaleno" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehEscaleno()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF09/ConsultaAlergias.java">
+<violation beginline="37" endline="37" begincolumn="12" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="ConsultaAlergias" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConsultaAlergias(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="49" endline="49" begincolumn="20" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="ehAlergicoA" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehAlergicoA(String)' has a cognitive complexity of 4, current threshold is 1
+</violation>
+<violation beginline="60" endline="60" begincolumn="25" endcolumn="39" rule="CognitiveComplexity" ruleset="Design" class="ConsultaAlergias" method="listarAlergias" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'listarAlergias()' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF10/ContaBancariaConcorrente.java">
+<violation beginline="10" endline="10" begincolumn="17" endcolumn="22" rule="CognitiveComplexity" ruleset="Design" class="ContaBancariaConcorrente" method="abrir" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'abrir()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="23" endline="23" begincolumn="17" endcolumn="23" rule="CognitiveComplexity" ruleset="Design" class="ContaBancariaConcorrente" method="fechar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'fechar()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="36" endline="36" begincolumn="17" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="ContaBancariaConcorrente" method="depositar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'depositar(BigDecimal)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="50" endline="50" begincolumn="17" endcolumn="22" rule="CognitiveComplexity" ruleset="Design" class="ContaBancariaConcorrente" method="sacar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'sacar(BigDecimal)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="77" endline="77" begincolumn="18" endcolumn="35" rule="CognitiveComplexity" ruleset="Design" class="ContaBancariaConcorrente" method="validarContaAtiva" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'validarContaAtiva()' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF11/ArvoreBinariaBusca.java">
+<violation beginline="19" endline="19" begincolumn="17" endcolumn="24" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="inserir" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'inserir(int)' has a cognitive complexity of 11, current threshold is 1
+</violation>
+<violation beginline="42" endline="42" begincolumn="17" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="inserirTodos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'inserirTodos(Iterable&lt;Integer&gt;)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+<violation beginline="50" endline="50" begincolumn="20" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="pesquisar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'pesquisar(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+<violation beginline="67" endline="67" begincolumn="18" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="ArvoreBinariaBusca" method="percorrerEmOrdem" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'percorrerEmOrdem(No, List&lt;Integer&gt;)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF12/ConsultaMatriz.java">
+<violation beginline="11" endline="11" begincolumn="12" endcolumn="26" rule="CognitiveComplexity" ruleset="Design" class="ConsultaMatriz" method="ConsultaMatriz" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The constructor 'ConsultaMatriz(String)' has a cognitive complexity of 10, current threshold is 1
+</violation>
+<violation beginline="49" endline="49" begincolumn="26" endcolumn="36" rule="CognitiveComplexity" ruleset="Design" class="ConsultaMatriz" method="obterLinha" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'obterLinha(int)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+<violation beginline="56" endline="56" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="ConsultaMatriz" method="obterColuna" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'obterColuna(int)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF13/SequenciaGestos.java">
+<violation beginline="6" endline="6" begincolumn="25" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="SequenciaGestos" method="converter" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'converter(int)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF14/NormalizadorTelefone.java">
+<violation beginline="4" endline="4" begincolumn="19" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="NormalizadorTelefone" method="normalizar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'normalizar(String)' has a cognitive complexity of 14, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF15/NumeracaoRomana.java">
+<violation beginline="10" endline="10" begincolumn="19" endcolumn="29" rule="CognitiveComplexity" ruleset="Design" class="NumeracaoRomana" method="paraRomano" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'paraRomano(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF16/DelimitadoresBalanceados.java">
+<violation beginline="6" endline="6" begincolumn="20" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="DelimitadoresBalanceados" method="estaBalanceado" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'estaBalanceado(String)' has a cognitive complexity of 15, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF17/VerificadorIsbn10.java">
+<violation beginline="2" endline="2" begincolumn="20" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="VerificadorIsbn10" method="ehValido" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehValido(String)' has a cognitive complexity of 10, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF18/DetectorPangrama.java">
+<violation beginline="6" endline="6" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="DetectorPangrama" method="ehPangrama" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehPangrama(String)' has a cognitive complexity of 8, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF19/DetectorIsograma.java">
+<violation beginline="4" endline="4" begincolumn="20" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="DetectorIsograma" method="ehIsograma" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehIsograma(String)' has a cognitive complexity of 12, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF20/DiferencaQuadrados.java">
+<violation beginline="18" endline="18" begincolumn="18" endcolumn="32" rule="CognitiveComplexity" ruleset="Design" class="DiferencaQuadrados" method="validarEntrada" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'validarEntrada(int)' has a cognitive complexity of 1, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF21/GraosTabuleiro.java">
+<violation beginline="6" endline="6" begincolumn="23" endcolumn="34" rule="CognitiveComplexity" ruleset="Design" class="GraosTabuleiro" method="graosNaCasa" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'graosNaCasa(int)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF22/ClassificadorDivisores.java">
+<violation beginline="8" endline="8" begincolumn="26" endcolumn="37" rule="CognitiveComplexity" ruleset="Design" class="ClassificadorDivisores" method="classificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'classificar(int)' has a cognitive complexity of 11, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF23/FatoracaoPrima.java">
+<violation beginline="6" endline="6" begincolumn="23" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="FatoracaoPrima" method="fatorar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'fatorar(long)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF24/SonsDivisibilidade.java">
+<violation beginline="2" endline="2" begincolumn="19" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="SonsDivisibilidade" method="converter" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'converter(int)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF25/CodificacaoRepeticoes.java">
+<violation beginline="4" endline="4" begincolumn="19" endcolumn="28" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="codificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'codificar(String)' has a cognitive complexity of 10, current threshold is 1
+</violation>
+<violation beginline="35" endline="35" begincolumn="19" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="decodificar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'decodificar(String)' has a cognitive complexity of 18, current threshold is 1
+</violation>
+<violation beginline="72" endline="72" begincolumn="21" endcolumn="38" rule="CognitiveComplexity" ruleset="Design" class="CodificacaoRepeticoes" method="ehCaractereValido" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'ehCaractereValido(char)' has a cognitive complexity of 2, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF26/SubcadeiasDigitos.java">
+<violation beginline="7" endline="7" begincolumn="25" endcolumn="42" rule="CognitiveComplexity" ruleset="Design" class="SubcadeiasDigitos" method="extrairSubcadeias" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'extrairSubcadeias(String, int)' has a cognitive complexity of 7, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF27/SomaMultiplosDistintos.java">
+<violation beginline="7" endline="7" begincolumn="17" endcolumn="31" rule="CognitiveComplexity" ruleset="Design" class="SomaMultiplosDistintos" method="somarMultiplos" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'somarMultiplos(List&lt;Integer&gt;, int)' has a cognitive complexity of 15, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF28/ContagemNucleotideos.java">
+<violation beginline="6" endline="6" begincolumn="36" endcolumn="42" rule="CognitiveComplexity" ruleset="Design" class="ContagemNucleotideos" method="contar" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'contar(String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF29/TranscricaoRna.java">
+<violation beginline="4" endline="4" begincolumn="19" endcolumn="30" rule="CognitiveComplexity" ruleset="Design" class="TranscricaoRna" method="transcrever" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'transcrever(String)' has a cognitive complexity of 3, current threshold is 1
+</violation>
+</file>
+<file name="Trabalho_DOO/03_Codigos/Gemini/RF30/PontuacaoDardos.java">
+<violation beginline="2" endline="2" begincolumn="16" endcolumn="33" rule="CognitiveComplexity" ruleset="Design" class="PontuacaoDardos" method="calcularPontuacao" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.10.0/pmd_rules_java_design.html#cognitivecomplexity" priority="3">
+The method 'calcularPontuacao(double, double)' has a cognitive complexity of 5, current threshold is 1
+</violation>
+</file>
+</pmd>

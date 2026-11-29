@@ -1,0 +1,180 @@
+ChatGPT RF01 Clock.java
+OK
+ChatGPT RF02 School.java
+OK
+ChatGPT RF03 HighScores.java
+OK
+ChatGPT RF04 Robot.java
+OK
+ChatGPT RF05 CircularBuffer.java
+OK
+ChatGPT RF06 SpaceAge.java
+OK
+ChatGPT RF07 IntegerSet.java
+OK
+ChatGPT RF08 Triangle.java
+OK
+ChatGPT RF09 Allergies.java
+OK
+ChatGPT RF10 BankAccount.java
+OK
+ChatGPT RF11 BinarySearchTree.java
+OK
+ChatGPT RF12 Matrix.java
+OK
+ChatGPT RF13 SecretHandshake.java
+OK
+ChatGPT RF14 PhoneNumber.java
+OK
+ChatGPT RF15 RomanNumerals.java
+OK
+ChatGPT RF16 MatchingBrackets.java
+OK
+ChatGPT RF17 IsbnVerifier.java
+OK
+ChatGPT RF18 Pangram.java
+OK
+ChatGPT RF19 Isogram.java
+OK
+ChatGPT RF20 DifferenceOfSquares.java
+OK
+ChatGPT RF21 Grains.java
+OK
+ChatGPT RF22 PerfectNumbers.java
+OK
+ChatGPT RF23 PrimeFactors.java
+OK
+ChatGPT RF24 Raindrops.java
+OK
+ChatGPT RF25 RunLengthEncoding.java
+OK
+ChatGPT RF26 Series.java
+OK
+ChatGPT RF27 SumOfMultiples.java
+OK
+ChatGPT RF28 NucleotideCount.java
+OK
+ChatGPT RF29 RnaTranscription.java
+OK
+ChatGPT RF30 Darts.java
+OK
+Claude RF01 Relogio24h.java
+OK
+Claude RF02 Escola.java
+OK
+Claude RF03 PlacarJogador.java
+OK
+Claude RF04 SimuladorRobo.java
+OK
+Claude RF05 BufferCircular.java
+OK
+Claude RF06 IdadePlanetaria.java
+OK
+Claude RF07 ConjuntoInteiros.java
+OK
+Claude RF08 ClassificacaoTriangulo.java
+OK
+Claude RF09 ConsultaAlergias.java
+OK
+Claude RF10 ContaBancaria.java
+OK
+Claude RF11 ArvoreBinariaBusca.java
+OK
+Claude RF12 MatrizTexto.java
+OK
+Claude RF13 SequenciaGestos.java
+OK
+Claude RF14 TelefoneNanp.java
+OK
+Claude RF15 NumeracaoRomana.java
+OK
+Claude RF16 DelimitadoresBalanceados.java
+OK
+Claude RF17 VerificadorIsbn10.java
+OK
+Claude RF18 DetectorPangrama.java
+OK
+Claude RF19 DetectorIsograma.java
+OK
+Claude RF20 DiferencaQuadrados.java
+OK
+Claude RF21 GraosTabuleiro.java
+OK
+Claude RF22 ClassificacaoNumero.java
+OK
+Claude RF23 FatoracaoPrima.java
+OK
+Claude RF24 SonsDivisibilidade.java
+OK
+Claude RF25 CodificacaoRepeticoes.java
+OK
+Claude RF26 SubcadeiasDigitos.java
+OK
+Claude RF27 SomaMultiplos.java
+OK
+Claude RF28 ContagemNucleotideos.java
+OK
+Claude RF29 TranscricaoRna.java
+OK
+Claude RF30 PontuacaoDardos.java
+OK
+Gemini RF01 Relogio24Horas.java
+OK
+Gemini RF02 MatriculaPorSerie.java
+OK
+Gemini RF03 PlacarJogador.java
+OK
+Gemini RF04 SimuladorRobo.java
+OK
+Gemini RF05 BufferCircular.java
+OK
+Gemini RF06 IdadePlanetaria.java
+OK
+Gemini RF07 ConjuntoInteiros.java
+OK
+Gemini RF08 ClassificadorTriangulo.java
+OK
+Gemini RF09 ConsultaAlergias.java
+OK
+Gemini RF10 ContaBancariaConcorrente.java
+OK
+Gemini RF11 ArvoreBinariaBusca.java
+OK
+Gemini RF12 ConsultaMatriz.java
+OK
+Gemini RF13 SequenciaGestos.java
+OK
+Gemini RF14 NormalizadorTelefone.java
+OK
+Gemini RF15 NumeracaoRomana.java
+OK
+Gemini RF16 DelimitadoresBalanceados.java
+OK
+Gemini RF17 VerificadorIsbn10.java
+OK
+Gemini RF18 DetectorPangrama.java
+OK
+Gemini RF19 DetectorIsograma.java
+OK
+Gemini RF20 DiferencaQuadrados.java
+OK
+Gemini RF21 GraosTabuleiro.java
+OK
+Gemini RF22 ClassificadorDivisores.java
+OK
+Gemini RF23 FatoracaoPrima.java
+OK
+Gemini RF24 SonsDivisibilidade.java
+OK
+Gemini RF25 CodificacaoRepeticoes.java
+OK
+Gemini RF26 SubcadeiasDigitos.java
+OK
+Gemini RF27 SomaMultiplosDistintos.java
+OK
+Gemini RF28 ContagemNucleotideos.java
+OK
+Gemini RF29 TranscricaoRna.java
+OK
+Gemini RF30 PontuacaoDardos.java
+OK

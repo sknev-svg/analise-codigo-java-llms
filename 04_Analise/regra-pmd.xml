@@ -1,0 +1,1 @@
+<ruleset name="Cognitive" xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"><description>All positive scores</description><rule ref="category/java/design.xml/CognitiveComplexity"><properties><property name="reportLevel" value="1"/></properties></rule></ruleset>

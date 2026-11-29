@@ -1,0 +1,4 @@
+Servico;Fontes;Compilaram;Nos_total;Nos_mediana;Prof_mediana;Tipos;NOM_total;NPM_total;CC_max_mediana;CC_max_absoluta
+ChatGPT;30;30;3433;101.5;11.0;34;73;69;5.0;17
+Claude;30;30;4705;133.5;12.0;36;91;85;6.0;22
+Gemini;30;30;5075;140.0;11.0;35;90;84;6.0;16

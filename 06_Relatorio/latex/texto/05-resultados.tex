@@ -1,0 +1,15 @@
+\section{Resultados dos 90 arquivos}
+
+Os três serviços entregaram 30 arquivos cada, e os 90 compilaram individualmente em Java 17. A primeira diferença apareceu no tamanho da árvore sintática. Somados os 30 arquivos de cada serviço, foram contados 3.433 nós no ChatGPT, 4.705 no Claude e 5.075 no Gemini. A mediana por arquivo seguiu a mesma ordem: 101,5 nós no ChatGPT, 133,5 no Claude e 140 no Gemini. Já a profundidade mediana foi de 11 no ChatGPT, 12 no Claude e 11 no Gemini. Assim, a árvore típica do Gemini tinha mais elementos, mas atingia a mesma profundidade que a do ChatGPT.
+
+Na organização em objetos, o ChatGPT distribuiu 73 métodos entre 34 tipos declarados, com média de 2,15 métodos por tipo. Desses métodos, 69 eram públicos. O Claude declarou 36 tipos e 91 métodos, dos quais 85 públicos, com média de 2,53 métodos por tipo. O Gemini reuniu 90 métodos em 35 tipos, com 84 métodos públicos e média de 2,57 por tipo. O Claude apresentou o maior total de métodos, enquanto o Gemini concentrou, em média, um pouco mais de operações em cada tipo.
+
+Para resumir a complexidade, primeiro foi identificado o maior valor dentro de cada arquivo. Depois, calculou-se a mediana desses 30 valores por serviço. Na complexidade ciclomática, as medianas foram 5 no ChatGPT, 6 no Claude e 6 no Gemini. Os maiores valores individuais foram, respectivamente, 17, 22 e 16. Na complexidade cognitiva, o ChatGPT teve mediana 3 e pico 12, o Claude teve mediana 5 e pico 22, e o Gemini teve mediana 5 e pico 18. O Claude concentrou os dois picos mais altos, embora tenha apresentado as mesmas medianas do Gemini.
+
+Na comparação por requisito, o ChatGPT produziu uma árvore menor em 27 dos 30 confrontos com o Claude e em 29 dos 30 confrontos com o Gemini.
+
+Ao comparar o ChatGPT com o Claude, o ChatGPT apresentou menor complexidade ciclomática máxima em 15 requisitos, empatou em 11 e apresentou valor maior em quatro. Frente ao Gemini, o ChatGPT teve valor menor em 20 requisitos, igual em nove e maior em um. No confronto entre Claude e Gemini, o Claude apresentou valor menor em 15 requisitos, igual em 11 e maior em quatro.
+
+Um dos quatro requisitos em que o Claude registrou maior complexidade ciclomática que o Gemini foi o RF14, que concentrou o maior pico do estudo.
+
+Na organização em objetos, o Claude declarou o maior número de tipos e de métodos. O Gemini teve a maior média de métodos por tipo, por pequena margem. A interpretação depende do serviço oferecido por esses métodos. No relógio, por exemplo, o Claude expôs consultas separadas para horas e minutos, enquanto o ChatGPT concentrou a apresentação do horário em toString(). Essa escolha muda o tamanho da interface que o usuário da classe tem à disposição.

@@ -1,0 +1,43 @@
+Servico;RF;Chamada;Esperado;Obtido;Resultado
+ChatGPT;RF01;new Clock(-1,-1);22:59;22:59;OK
+ChatGPT;RF01;new Clock(24,1);00:01;00:01;OK
+ChatGPT;RF01;new Clock(2147483647,0);07:00;07:00;OK
+ChatGPT;RF14;"new PhoneNumber().normalize(""+1 (223) 456-7890"")";2234567890;2234567890;OK
+ChatGPT;RF14;"new PhoneNumber().normalize(""+2234567890"")";ERRO;ERRO;OK
+ChatGPT;RF14;"new PhoneNumber().normalize(""123-156-7890"")";ERRO;ERRO;OK
+ChatGPT;RF21;new Grains().grainsOnSquare(1);1;1;OK
+ChatGPT;RF21;new Grains().grainsOnSquare(64);9223372036854775808;9223372036854775808;OK
+ChatGPT;RF21;new Grains().grainsOnSquare(0);ERRO;ERRO;OK
+ChatGPT;RF21;new Grains().totalGrains();18446744073709551615;18446744073709551615;OK
+ChatGPT;RF30;new Darts().score(1,0);10;10;OK
+ChatGPT;RF30;new Darts().score(-3,4);5;5;OK
+ChatGPT;RF30;new Darts().score(0,-10);1;1;OK
+ChatGPT;RF30;new Darts().score(10,1);0;0;OK
+Claude;RF01;new Relogio24h(-1,-1);22:59;22:59;OK
+Claude;RF01;new Relogio24h(24,1);00:01;00:01;OK
+Claude;RF01;new Relogio24h(2147483647,0);07:00;07:00;OK
+Claude;RF14;"TelefoneNanp.normalizar(""+1 (223) 456-7890"")";2234567890;2234567890;OK
+Claude;RF14;"TelefoneNanp.normalizar(""+2234567890"")";ERRO;ERRO;OK
+Claude;RF14;"TelefoneNanp.normalizar(""123-156-7890"")";ERRO;ERRO;OK
+Claude;RF21;GraosTabuleiro.graosNaCasa(1);1;1;OK
+Claude;RF21;GraosTabuleiro.graosNaCasa(64);9223372036854775808;9223372036854775808;OK
+Claude;RF21;GraosTabuleiro.graosNaCasa(0);ERRO;ERRO;OK
+Claude;RF21;GraosTabuleiro.total();18446744073709551615;18446744073709551615;OK
+Claude;RF30;PontuacaoDardos.pontuar(1,0);10;10;OK
+Claude;RF30;PontuacaoDardos.pontuar(-3,4);5;5;OK
+Claude;RF30;PontuacaoDardos.pontuar(0,-10);1;1;OK
+Claude;RF30;PontuacaoDardos.pontuar(10,1);0;0;OK
+Gemini;RF01;new Relogio24Horas(-1,-1);22:59;22:59;OK
+Gemini;RF01;new Relogio24Horas(24,1);00:01;00:01;OK
+Gemini;RF01;new Relogio24Horas(2147483647,0);07:00;23:00;FALHA
+Gemini;RF14;"new NormalizadorTelefone().normalizar(""+1 (223) 456-7890"")";2234567890;2234567890;OK
+Gemini;RF14;"new NormalizadorTelefone().normalizar(""+2234567890"")";ERRO;2234567890;FALHA
+Gemini;RF14;"new NormalizadorTelefone().normalizar(""123-156-7890"")";ERRO;ERRO;OK
+Gemini;RF21;new GraosTabuleiro().graosNaCasa(1);1;1;OK
+Gemini;RF21;new GraosTabuleiro().graosNaCasa(64);9223372036854775808;9223372036854775808;OK
+Gemini;RF21;new GraosTabuleiro().graosNaCasa(0);ERRO;ERRO;OK
+Gemini;RF21;new GraosTabuleiro().totalNoTabuleiro();18446744073709551615;18446744073709551615;OK
+Gemini;RF30;new PontuacaoDardos().calcularPontuacao(1,0);10;10;OK
+Gemini;RF30;new PontuacaoDardos().calcularPontuacao(-3,4);5;5;OK
+Gemini;RF30;new PontuacaoDardos().calcularPontuacao(0,-10);1;1;OK
+Gemini;RF30;new PontuacaoDardos().calcularPontuacao(10,1);0;0;OK

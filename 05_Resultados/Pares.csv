@@ -1,0 +1,7 @@
+A;B;Medida;A_menor;Iguais;A_maior
+ChatGPT;Claude;Nos_AST;27;0;3
+ChatGPT;Claude;CC_max;15;11;4
+ChatGPT;Gemini;Nos_AST;29;0;1
+ChatGPT;Gemini;CC_max;20;9;1
+Claude;Gemini;Nos_AST;18;0;12
+Claude;Gemini;CC_max;15;11;4

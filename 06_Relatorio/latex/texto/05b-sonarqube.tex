@@ -1,0 +1,13 @@
+\section{Análise com o SonarQube}
+Os 90 fontes originais foram distribuídos em três projetos locais, com 30 requisitos por serviço. A análise utilizou SonarQube Community Edition 10.6.0.92116, SonarScanner CLI 5.0.1.3006 e o analisador Java 8.0.1.36337. Cada projeto recebeu os fontes e os respectivos arquivos compilados para Java 17. Os projetos foram processados na mesma instância, com o perfil Java Sonar way. Após a conclusão das três tarefas, os valores foram extraídos pelas APIs measures/component e measures/component\_tree e a listagem da API confirmou 30 arquivos em cada projeto.
+
+O SonarQube forneceu as medidas complexity e cognitive\_complexity, além das linhas efetivas de código (ncloc) para contextualizar o tamanho. O total de um projeto acumula contribuições de várias operações; a mediana por arquivo foi calculada sobre os 30 valores retornados para cada lote. As medições anteriores com Medir.java e PMD registram a operação mais complexa de cada arquivo. Essa diferença de unidade justifica apresentar as duas séries separadamente. A contagem de nós, a profundidade da AST e as definições específicas de NOM e NPM continuam atribuídas ao analisador baseado na API do JDK {[}2, 8{]}.
+
+\subsection{Resultados por serviço}
+No projeto do ChatGPT, o SonarQube identificou 30 arquivos e 872 linhas efetivas de código. A complexidade ciclomática acumulada foi 244 e a cognitiva foi 169. Considerando separadamente os 30 valores por arquivo, as medianas foram 7,0 para a ciclomática e 4,0 para a cognitiva.
+
+No projeto do Claude, o SonarQube identificou 30 arquivos e 1.126 linhas efetivas de código. A complexidade ciclomática acumulada foi 317 e a cognitiva foi 239. Considerando separadamente os 30 valores por arquivo, as medianas foram 9,0 para a ciclomática e 6,0 para a cognitiva.
+
+No projeto do Gemini, o SonarQube identificou 30 arquivos e 1.163 linhas efetivas de código. A complexidade ciclomática acumulada foi 320 e a cognitiva foi 250. Considerando separadamente os 30 valores por arquivo, as medianas foram 9,0 para a ciclomática e 7,0 para a cognitiva.
+
+O RF14 oferece uma comparação sob o mesmo requisito. Para ChatGPT, Claude e Gemini, nessa ordem, o SonarQube registrou complexidade ciclomática por arquivo de 9, 23, 16 e complexidade cognitiva de 9, 22, 14. Os resultados devem ser lidos junto com as implementações: expressões regulares concentram verificações em chamadas de biblioteca, enquanto uma sequência de verificações explícitas introduz mais decisões visíveis no fonte.

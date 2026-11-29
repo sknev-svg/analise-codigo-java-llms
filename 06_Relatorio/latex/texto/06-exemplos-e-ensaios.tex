@@ -1,0 +1,17 @@
+\section{O que os números escondem}
+
+\textbf{RF14 · O custo de validar um telefone.} O ChatGPT usa expressões regulares para parte da validação e atinge CC 9. O Claude percorre os caracteres e explicita os testes de prefixo, comprimento, código de área e central telefônica, alcançando 22. O Gemini também percorre os caracteres e chega a 16. Para complexidade cognitiva, o PMD registrou 9, 22 e 14 para ChatGPT, Claude e Gemini, na mesma ordem. A expressão regular desloca parte do trabalho para a biblioteca, fora da contagem local de decisões. Por isso, a diferença de 13 pontos entre ChatGPT e Claude não mede, sozinha, quanto esforço uma pessoa gastaria para entender as duas soluções.
+
+\textbf{RF10 · Concorrência na conta bancária.} ChatGPT e Claude sincronizam métodos inteiros com synchronized. O Gemini usa ReentrantLock e libera o bloqueio em blocos finally. As três árvores têm, respectivamente, 133, 165 e 238 nós. A sequência de adquirir e liberar o bloqueio ajuda a explicar a árvore maior do Gemini. Claude e Gemini representam o saldo com BigDecimal. O ChatGPT escolheu long e verificou o estouro da soma com Math.addExact. O requisito não fixava uma unidade monetária. Essas decisões merecem ser discutidas antes de atribuir vantagem à implementação mais curta.
+
+\textbf{RF06 · O caso de maior complexidade no ChatGPT.} O método de idade planetária aceita nomes em português e em inglês. São oito planetas com dois rótulos por planeta. Com a regra de contagem adotada, isso resulta em 1 + 16 = 17. O valor alto se explica por uma tabela de alternativas, ainda que o cálculo da idade seja uma única divisão.
+
+\subsection{Verificação complementar com entradas reais}
+
+Foram executados 14 casos por serviço, distribuídos entre relógio (3), telefone (3), grãos no tabuleiro (4) e dardos (4). A seleção procurou transbordamento, prefixos inválidos, exatidão inteira e inclusão nas fronteiras do alvo. Os adaptadores chamam os métodos de cada entrega com os mesmos dados. No CSV de ensaios constam chamada, resultado esperado e resultado observado para as 42 execuções.
+
+No relógio, a entrada de 2.147.483.647 horas e zero minutos deveria resultar em 07:00. ChatGPT e Claude devolveram esse horário, enquanto o Gemini retornou 23:00. Na validação do telefone +2234567890, esperava-se a rejeição da entrada. ChatGPT e Claude a rejeitaram, mas o Gemini a aceitou.
+
+Nos outros dois requisitos examinados, as três soluções reproduziram os resultados esperados. No tabuleiro, todas calcularam exatamente o total de grãos nas 64 casas, equivalente a dois elevado a 64 menos um. Nos dardos, o lançamento no ponto ($-3$, 4) está a cinco unidades do centro, exatamente na borda da faixa de cinco pontos. Os três programas atribuíram cinco pontos.
+
+No relógio do Gemini, a multiplicação das horas por 60 ocorre em int antes da normalização. No telefone, o código remove o sinal de mais antes de conferir se ele introduz o prefixo +1. Os resultados foram 14/14 no ChatGPT, 14/14 no Claude e 12/14 no Gemini. Os casos foram escolhidos para investigar limites específicos após a leitura dos códigos. Esses totais descrevem os ensaios executados e não estimam a taxa de acerto dos 30 programas.

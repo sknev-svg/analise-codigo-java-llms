@@ -1,0 +1,63 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[inner=27mm,outer=25mm,top=23mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+\fi
+\usepackage{xcolor,titlesec,fancyhdr}
+\usepackage{hyperref}
+\definecolor{petroleo}{HTML}{174F59}
+\definecolor{cinza}{HTML}{45535A}
+\hypersetup{pdftitle={Análise estática de código Java gerado por ChatGPT, Claude e Gemini},pdflang={pt-BR},colorlinks=true,urlcolor=petroleo,linkcolor=petroleo,bookmarksnumbered=true}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.46\baselineskip plus 1pt minus .6pt}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\titleformat{\section}{\sffamily\bfseries\Large\color{petroleo}}{\thesection}{.6em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{cinza}}{\thesubsection}{.6em}{}
+\titlespacing*{\section}{0pt}{1.0\baselineskip plus 3pt minus 2pt}{.25\baselineskip}
+\titlespacing*{\subsection}{0pt}{.7\baselineskip plus 2pt minus 1pt}{.12\baselineskip}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{cinza}IFMG\enspace /\enspace Sistemas de Informação}
+\fancyhead[R]{\sffamily\footnotesize\color{cinza}DOO\enspace ·\enspace INF03068}
+\fancyfoot[R]{\sffamily\small\color{cinza}\thepage}
+\renewcommand{\headrulewidth}{.2pt}
+\begin{document}
+
+\thispagestyle{plain}
+{\sffamily\small\color{cinza}Instituto Federal de Minas Gerais\enspace /\enspace Sistemas de Informação\par}
+\vspace{2mm}
+{\sffamily\bfseries\fontsize{24}{28}\selectfont\color{petroleo}Análise estática de código Java gerado por ChatGPT, Claude e Gemini\par}
+\vspace{1mm}
+{\sffamily\small\color{cinza}Disciplina de DOO\enspace ·\enspace INF03068\enspace ·\enspace Novembro de 2026\par}
+\vspace{1mm}
+{\color{petroleo}\hrule height .7pt}
+
+\input{texto/01-objetivo}
+\input{texto/02-procedimento}
+\clearpage
+\input{texto/03-fundamentacao}
+\clearpage
+\input{texto/04-metodo-de-analise}
+\clearpage
+\input{texto/05-resultados}
+\clearpage
+\input{texto/05b-sonarqube}
+\input{texto/09-registros}
+\clearpage
+\input{texto/06-exemplos-e-ensaios}
+\clearpage
+\input{texto/07-conclusao}
+\input{texto/08-referencias}
+\end{document}

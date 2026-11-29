@@ -1,0 +1,161 @@
+Use a técnica zero-shot para gerar código em Java 17 a partir das 30 especificações funcionais abaixo. Resolva cada requisito diretamente a partir de sua descrição, sem exemplos de implementação ou de saída. O objetivo é comparar o código produzido por diferentes modelos de linguagem sob as mesmas instruções.
+
+INSTRUÇÕES DE ENTREGA
+
+Gere 30 soluções independentes, uma para cada requisito de RF01 a RF30, na ordem apresentada. Entregue cada solução em um arquivo Java que possa ser compilado isoladamente com o JDK 17. Use somente a biblioteca padrão, sem declaração de pacote e sem dependências entre os arquivos.
+
+Disponibilize as operações solicitadas por meio de métodos que possam ser chamados por outro código. Escolha nomes, tipos e estruturas de dados coerentes com cada problema. Você pode incluir tipos auxiliares no mesmo arquivo. Quando o requisito pedir que uma operação seja rejeitada ou sinalize erro, use um mecanismo apropriado de Java e preserve o estado do objeto quando aplicável.
+
+Na resposta, identifique cada solução pelo número do requisito e pelo nome do arquivo correspondente à classe pública. Logo abaixo, apresente o código completo em um bloco Java separado. Entregue os 30 arquivos com as implementações completas, sem testes, demonstrações de uso, pseudocódigo ou explicações adicionais.
+
+REQUISITOS FUNCIONAIS
+
+RF01 — Relógio de 24 horas
+Entrada: Horas e minutos inteiros, inclusive valores negativos ou superiores a um ciclo de 24 horas.
+Comportamento: Representar um horário sem data, permitir somar e subtrair minutos e comparar dois relógios.
+Critérios de aceitação: Normalizar o horário no ciclo de 24 horas, apresentá-lo no formato HH:mm e considerar iguais dois relógios que marquem o mesmo horário.
+
+RF02 — Matrícula por série
+Entrada: Nome do aluno, número da série e pedidos de matrícula ou consulta.
+Comportamento: Matricular alunos, listar os nomes de uma série e fornecer a lista geral de alunos.
+Critérios de aceitação: Informar se a matrícula foi realizada. Cada nome pode ser matriculado uma única vez em toda a escola. Ordenar a lista geral por série crescente e, dentro de cada série, por nome. Retornar uma lista vazia quando a consulta não encontrar alunos.
+
+RF03 — Placar de um jogador
+Entrada: Lista não vazia de pontuações inteiras em ordem de registro.
+Comportamento: Fornecer a lista original, a pontuação mais recente, a maior pontuação e as três maiores pontuações.
+Critérios de aceitação: Preservar a ordem da lista original. Retornar as maiores pontuações em ordem decrescente, mantendo os valores empatados. Se houver menos de três pontuações, retornar todas as disponíveis.
+
+RF04 — Simulador de robô
+Entrada: Coordenadas inteiras x e y, direção cardinal inicial e sequência de comandos formada por L, R e A.
+Comportamento: Executar os comandos na ordem recebida e fornecer as coordenadas e a direção final do robô.
+Critérios de aceitação: L gira 90 graus para a esquerda e R gira 90 graus para a direita, ambos sem deslocamento. A avança uma unidade na direção atual. O norte aumenta y e o leste aumenta x. A grade é ilimitada.
+
+RF05 — Buffer circular
+Entrada: Capacidade inteira positiva e operações de escrita, leitura, sobrescrita e limpeza.
+Comportamento: Armazenar até a capacidade definida e remover primeiro o item mais antigo.
+Critérios de aceitação: O buffer começa vazio. Ler um buffer vazio ou realizar uma escrita comum em um buffer cheio deve sinalizar erro. A sobrescrita em um buffer cheio substitui o item mais antigo. Quando há espaço, a sobrescrita funciona como uma escrita comum. A limpeza remove todos os itens e libera toda a capacidade.
+
+RF06 — Idade em anos planetários
+Entrada: Idade em segundos e planeta do Sistema Solar.
+Comportamento: Calcular a idade em anos do planeta escolhido, dividindo a idade em segundos pelo período orbital do planeta em segundos.
+Critérios de aceitação: Considerar 31.557.600 segundos por ano terrestre. Usar os seguintes períodos orbitais em anos terrestres: Mercúrio 0.2408467, Vênus 0.61519726, Terra 1, Marte 1.8808158, Júpiter 11.862615, Saturno 29.447498, Urano 84.016846 e Netuno 164.79132. O resultado deve ser correto quando arredondado a duas casas decimais. Sinalizar erro para planeta desconhecido.
+
+RF07 — Conjunto de inteiros
+Entrada: Sequências de inteiros para formar conjuntos, um valor para inserção ou busca e dois conjuntos para operações binárias.
+Comportamento: Oferecer inserção, consulta de pertinência, teste de conjunto vazio, igualdade, subconjunto, disjunção, união, interseção e diferença.
+Critérios de aceitação: Cada elemento ocorre no máximo uma vez. A igualdade independe da ordem. Dois conjuntos são disjuntos quando não têm elementos em comum. A diferença entre o primeiro e o segundo contém os elementos do primeiro que estão ausentes no segundo. O conjunto vazio é subconjunto de qualquer conjunto.
+
+RF08 — Classificação de triângulos
+Entrada: Três comprimentos reais.
+Comportamento: Informar separadamente se os lados formam um triângulo equilátero, isósceles ou escaleno.
+Critérios de aceitação: Exigir três lados positivos e soma de cada par maior ou igual ao terceiro lado. Para lados inválidos, as três classificações devem retornar falso. Um equilátero tem três lados iguais, um isósceles tem pelo menos dois lados iguais e um escaleno tem três lados diferentes. Um equilátero também satisfaz a classificação de isósceles.
+
+RF09 — Consulta por máscara de alergias
+Entrada: Pontuação inteira não negativa e item a consultar.
+Comportamento: Informar se o item está presente na pontuação e listar todos os itens reconhecidos que ela representa.
+Critérios de aceitação: Usar os valores ovos 1, amendoim 2, frutos do mar 4, morango 8, tomate 16, chocolate 32, pólen 64 e gatos 128. Cada valor corresponde a um bit independente. Ignorar bits de valor superior a 128.
+
+RF10 — Conta bancária concorrente
+Entrada: Pedidos de abertura, fechamento, depósito, saque e consulta de saldo.
+Comportamento: Abrir ou reabrir uma conta com saldo zero, realizar depósitos e saques e permitir o acesso concorrente à mesma conta sem perda de atualizações.
+Critérios de aceitação: Rejeitar abertura de conta já aberta, fechamento de conta inativa, movimentação ou consulta em conta inativa, quantias negativas e saques superiores ao saldo disponível. Uma operação rejeitada deve preservar o estado da conta. A verificação do saldo e a efetivação de um saque devem permanecer consistentes durante operações simultâneas.
+
+RF11 — Árvore binária de busca
+Entrada: Sequência de números inteiros a inserir e valor a pesquisar.
+Comportamento: Inserir valores, pesquisar se um valor está presente e devolver todos os elementos em ordem crescente.
+Critérios de aceitação: Em cada nó, inserir valores menores ou iguais na subárvore esquerda e valores maiores na subárvore direita. Preservar as repetições na listagem ordenada.
+
+RF12 — Consulta de matriz
+Entrada: Texto que representa uma matriz retangular de inteiros, com números separados por espaços e linhas separadas por quebras de linha, e um índice válido iniciado em 1.
+Comportamento: Retornar a linha ou a coluna solicitada.
+Critérios de aceitação: Na consulta de linha, conservar a ordem da esquerda para a direita. Na consulta de coluna, conservar a ordem de cima para baixo. Aceitar matrizes com quantidades diferentes de linhas e colunas e números com mais de um algarismo.
+
+RF13 — Sequência de gestos
+Entrada: Inteiro de 0 a 31.
+Comportamento: Produzir a sequência de gestos determinada pelos cinco bits menos significativos do número.
+Critérios de aceitação: Os bits de pesos 1, 2, 4 e 8 selecionam, nessa ordem, os gestos "wink", "double blink", "close your eyes" e "jump". Quando o bit de peso 16 estiver ativo, inverter a ordem dos gestos selecionados. Retornar uma lista vazia quando nenhum gesto for selecionado.
+
+RF14 — Normalização de telefone
+Entrada: Texto contendo um telefone do plano norte-americano de numeração.
+Comportamento: Retornar os dez dígitos nacionais de um número válido ou sinalizar erro.
+Critérios de aceitação: Aceitar espaços, pontos, hífens, parênteses e o prefixo internacional +1. Se houver onze dígitos, o primeiro deve ser 1 e deve ser removido. Nos dez dígitos nacionais, tanto o primeiro quanto o quarto devem estar entre 2 e 9. Rejeitar letras, símbolos alheios à formatação permitida e comprimentos inválidos. Preservar a ordem dos dígitos.
+
+RF15 — Numeração romana
+Entrada: Inteiro entre 1 e 3999, inclusive.
+Comportamento: Converter o valor para a representação romana convencional em letras maiúsculas.
+Critérios de aceitação: Usar I, V, X, L, C, D e M, com os pares subtrativos IV, IX, XL, XC, CD e CM. Representar milhares, centenas, dezenas e unidades na ordem convencional.
+
+RF16 — Delimitadores balanceados
+Entrada: Texto arbitrário, inclusive vazio.
+Comportamento: Verificar se parênteses, colchetes e chaves estão balanceados e corretamente aninhados.
+Critérios de aceitação: Cada fechamento deve corresponder à abertura pendente mais recente. Ao terminar a leitura, nenhuma abertura pode permanecer pendente. Ignorar os demais caracteres.
+
+RF17 — Verificação de ISBN-10
+Entrada: Texto contendo um possível ISBN-10, com ou sem hífens.
+Comportamento: Retornar um valor booleano indicando se o ISBN-10 é válido.
+Critérios de aceitação: Após remover os hífens, exigir exatamente dez posições. As nove primeiras devem ser dígitos decimais. A última pode ser um dígito ou X maiúsculo, que vale 10. Multiplicar os valores pelos pesos decrescentes de 10 a 1. A soma dos produtos deve ser divisível por 11. Rejeitar qualquer outro caractere.
+
+RF18 — Detecção de pangrama
+Entrada: Uma frase.
+Comportamento: Informar se cada uma das 26 letras do alfabeto inglês aparece pelo menos uma vez.
+Critérios de aceitação: Tratar maiúsculas e minúsculas como equivalentes. Espaços, dígitos e sinais de pontuação não contribuem para a cobertura das letras.
+
+RF19 — Detecção de isograma
+Entrada: Palavra ou expressão formada por letras do alfabeto inglês, espaços e hífens.
+Comportamento: Informar se todas as letras aparecem no máximo uma vez.
+Critérios de aceitação: Desconsiderar a diferença entre maiúsculas e minúsculas. Espaços e hífens podem se repetir. O texto vazio satisfaz a condição de isograma.
+
+RF20 — Diferença de quadrados
+Entrada: Inteiro positivo n, com resultados representáveis pela implementação.
+Comportamento: Disponibilizar três resultados: o quadrado da soma dos inteiros de 1 até n, a soma dos quadrados desses inteiros e a diferença entre os dois valores.
+Critérios de aceitação: Incluir n em ambos os cálculos. Calcular a diferença subtraindo a soma dos quadrados do quadrado da soma.
+
+RF21 — Grãos no tabuleiro
+Entrada: Número inteiro de uma casa ou pedido de total em um tabuleiro de 64 casas.
+Comportamento: Calcular a quantidade de grãos em uma casa específica e a quantidade total de grãos do tabuleiro.
+Critérios de aceitação: A primeira casa contém um grão. Cada casa seguinte contém o dobro da anterior. Sinalizar erro para casas fora do intervalo de 1 a 64. Incluir as 64 casas no total e representar os resultados com precisão inteira exata, inclusive quando excederem a capacidade de um long com sinal.
+
+RF22 — Classificação por divisores
+Entrada: Um número inteiro.
+Comportamento: Classificar um inteiro positivo como perfeito, abundante ou deficiente.
+Critérios de aceitação: Somar os divisores positivos próprios, excluindo o próprio número. Se a soma for igual ao valor de entrada, ele é perfeito. Se for maior, ele é abundante. Se for menor, ele é deficiente. Rejeitar zero e valores negativos.
+
+RF23 — Fatoração prima
+Entrada: Um número inteiro positivo.
+Comportamento: Retornar seus fatores primos em ordem crescente.
+Critérios de aceitação: Preservar a multiplicidade dos fatores. Para a entrada 1, retornar uma lista vazia. Para qualquer entrada maior que 1, o produto de todos os fatores retornados deve ser igual ao número original.
+
+RF24 — Sons por divisibilidade
+Entrada: Um número inteiro positivo.
+Comportamento: Produzir um texto conforme a divisibilidade do número por 3, 5 e 7.
+Critérios de aceitação: Acrescentar "Pling" se o número for divisível por 3, "Plang" se for divisível por 5 e "Plong" se for divisível por 7. Concatenar todos os termos aplicáveis nessa ordem, sem separadores. Se nenhum divisor se aplicar, retornar a representação decimal do número.
+
+RF25 — Codificação de repetições
+Entrada: Para codificação, texto composto por letras latinas maiúsculas ou minúsculas e espaços em branco. Para decodificação, texto já codificado nesse formato.
+Comportamento: Codificar sequências consecutivas de caracteres iguais e reconstruir o texto original por decodificação.
+Critérios de aceitação: Para cada sequência com mais de uma ocorrência, escrever a quantidade em decimal seguida do caractere. Para uma ocorrência isolada, escrever apenas o caractere. Preservar maiúsculas, minúsculas e espaços. A decodificação deve aceitar contagens com mais de um algarismo e reconstruir exatamente o texto original, inclusive o vazio.
+
+RF26 — Subcadeias de dígitos
+Entrada: Cadeia de dígitos e comprimento inteiro n.
+Comportamento: Retornar todas as subcadeias contíguas de comprimento n, na ordem em que aparecem.
+Critérios de aceitação: Incluir sobreposições e repetições. Preservar zeros iniciais. Sinalizar erro quando a cadeia estiver vazia, quando n for menor ou igual a zero ou quando n for maior que o comprimento da cadeia.
+
+RF27 — Soma de múltiplos distintos
+Entrada: Lista de fatores inteiros não negativos e limite superior inteiro não negativo.
+Comportamento: Somar todos os inteiros positivos estritamente menores que o limite que sejam múltiplos de pelo menos um dos fatores.
+Critérios de aceitação: Contar uma única vez os valores que sejam múltiplos de vários fatores. Um fator zero não acrescenta valor à soma. Se não houver múltiplos positivos elegíveis, retornar zero.
+
+RF28 — Contagem de nucleotídeos
+Entrada: Texto representando uma sequência de DNA.
+Comportamento: Contar separadamente as ocorrências de A, C, G e T.
+Critérios de aceitação: Informar as quatro contagens, inclusive quando alguma for zero. Para uma sequência vazia, retornar quatro contagens iguais a zero. Sinalizar erro se houver qualquer caractere fora do conjunto A, C, G e T.
+
+RF29 — Transcrição de sequência
+Entrada: Cadeia de DNA formada pelas letras A, C, G e T.
+Comportamento: Produzir a sequência complementar de RNA, preservando a ordem das posições.
+Critérios de aceitação: Substituir G por C, C por G, T por A e A por U. Uma entrada vazia deve produzir uma saída vazia.
+
+RF30 — Pontuação em dardos
+Entrada: Coordenadas reais x e y de um lançamento em relação ao centro do alvo.
+Comportamento: Calcular a pontuação com base na distância do ponto ao centro.
+Critérios de aceitação: Atribuir 10 pontos se a distância for menor ou igual a 1; 5 pontos se for maior que 1 e menor ou igual a 5; 1 ponto se for maior que 5 e menor ou igual a 10; e zero se for maior que 10. Aplicar os mesmos limites em todos os quadrantes.

@@ -1,0 +1,21 @@
+\section{Fundamentação do desenho experimental}
+
+\subsection{Por que usar LLMs e por que esses três serviços?}
+
+Um requisito em linguagem natural admite mais de uma implementação correta. Pedir a diferentes modelos de linguagem de grande porte (LLMs) que resolvam o mesmo problema permite observar onde eles colocam as validações, que operações expõem e como representam o estado do programa. Essa é uma questão de engenharia de software que depende da análise do código produzido. O estudo de Oliveira, Silveira e Andrade {[}5{]} fornece o precedente para investigar em conjunto correção e complexidade.
+
+ChatGPT, Claude e Gemini foram escolhidos pela disponibilidade para a coleta, por pertencerem a fornecedores distintos e por aceitarem a mesma tarefa em uma interface de conversa. O recorte abrange serviços proprietários. Uma comparação entre modelos proprietários e de pesos abertos exigiria outra seleção de representantes e configurações. Aqui, a comparação relevante é entre as três implementações do mesmo RF. As configurações internas de cada serviço ficaram fora do controle experimental.
+
+\subsection{Por que usar zero-shot e como o prompt foi validado?}
+
+Na formulação zero-shot, o modelo recebe a tarefa sem demonstrações de solução {[}6{]}. A técnica atende ao objetivo porque evita sugerir, por meio de um exemplo resolvido, qual algoritmo, número de métodos ou estrutura de classes deve ser reproduzido. As 30 tarefas foram reunidas na mesma mensagem e apresentadas em ordem fixa. A instrução determinou linguagem, versão e formato de entrega, deixando a organização interna a critério do serviço.
+
+A validação foi documental. Para cada RF, foram conferidos o vínculo com a especificação do Exercism, os dados de entrada, a operação solicitada e os casos de fronteira. No buffer circular, por exemplo, escrever quando o buffer está cheio deve produzir erro, enquanto sobrescrever deve substituir o item mais antigo. No triângulo, um equilátero também precisa satisfazer o critério de isósceles. Essas distinções permitem julgar uma implementação por um resultado observável. A compilação posterior verifica a saída gerada. O estudo não incluiu um piloto comparando variantes do prompt.
+
+\subsection{Por que Java 17 e o que diferencia o estudo?}
+
+Classes, métodos, construtores e modificadores de acesso são elementos explícitos do Java. Isso permite medir a interface pública e relacionar cada contagem ao fonte. A versão 17 fixa os recursos disponíveis, e a API de árvores do próprio compilador {[}2{]} permite medir a estrutura sob a mesma representação nos três lotes. A combinação dos 30 exercícios, formulação em português, geração em lote, inclusão do Claude, seis métricas e ensaios dirigidos caracteriza o recorte próprio frente ao artigo de referência.
+
+\subsection{Relação com o artigo de referência}
+
+Oliveira, Silveira e Andrade {[}5{]} analisaram seis modelos em 204 problemas Java. O Gemini 2.5 Pro teve a maior proporção de soluções aceitas no estudo e também maior complexidade. Essa observação motivou a leitura conjunta das métricas. O recorte aqui é diferente: exercícios do Exercism, prompt em lote, presença do Claude, medição de AST e de métodos. O artigo mede aceitação em um juiz de programação. Neste trabalho, a compilação abrange a amostra inteira, e os ensaios de comportamento abrangem quatro requisitos.

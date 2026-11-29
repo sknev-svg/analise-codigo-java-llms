@@ -1,0 +1,149 @@
+RF01 — Relógio de 24 horas
+Entrada e condições: Horas e minutos inteiros, inclusive valores negativos ou superiores ao ciclo.
+Comportamento: O relógio deve representar um horário sem data, permitir somar e subtrair minutos e comparar horários.
+Critérios de aceitação: Normalize o horário no ciclo de 24 horas, apresente HH:mm e considere iguais dois relógios que marquem o mesmo horário.
+
+RF02 — Matrícula por série
+Entrada e condições: Nome de aluno e número da série; pedidos de matrícula e consulta.
+Comportamento: O cadastro deve matricular alunos, listar os nomes de uma série e fornecer a lista geral.
+Critérios de aceitação: Informe se a inclusão ocorreu. Um nome só pode ser matriculado uma vez na escola. Ordene por série crescente e, em cada série, por nome. Consultas sem alunos retornam lista vazia.
+
+RF03 — Placar de um jogador
+Entrada e condições: Lista não vazia de pontuações inteiras em ordem de registro.
+Comportamento: O placar deve fornecer a lista original, o último valor, o maior valor e os três maiores.
+Critérios de aceitação: Preserve a ordem da lista original. No ranking, use ordem decrescente, mantenha empates e devolva os valores disponíveis quando houver menos de três.
+
+RF04 — Simulador de robô
+Entrada e condições: Coordenadas inteiras x e y, rumo inicial cardinal e sequência com L, R e A.
+Comportamento: O robô deve executar os comandos na ordem recebida e informar a posição e o rumo finais.
+Critérios de aceitação: L gira 90 graus à esquerda e R à direita, sem deslocamento. A avança uma unidade no rumo atual. Norte aumenta y e leste aumenta x. A grade é ilimitada.
+
+RF05 — Buffer circular
+Entrada e condições: Capacidade positiva e operações de escrita, leitura, sobrescrita e limpeza.
+Comportamento: O buffer deve armazenar até a capacidade definida e retirar primeiro o item mais antigo.
+Critérios de aceitação: Comece vazio. Sinalize erro ao ler vazio ou escrever normalmente quando cheio. A sobrescrita descarta o mais antigo apenas se cheio. A limpeza libera toda a capacidade.
+
+RF06 — Idade em anos planetários
+Entrada e condições: Idade em segundos e nome de um planeta.
+Comportamento: O conversor deve calcular a idade dividindo os segundos pelo período orbital do planeta em segundos.
+Critérios de aceitação: Use 31557600 segundos por ano terrestre. Fatores em anos terrestres: Mercúrio 0.2408467, Vênus 0.61519726, Terra 1, Marte 1.8808158, Júpiter 11.862615, Saturno 29.447498, Urano 84.016846 e Netuno 164.79132. Sinalize planeta desconhecido. O valor deve coincidir com o canônico quando arredondado a duas casas decimais.
+
+RF07 — Conjunto de inteiros
+Entrada e condições: Sequências de inteiros, um valor para inserção ou busca e dois conjuntos para operações binárias.
+Comportamento: O tipo conjunto deve oferecer inserção, pertinência, teste de vazio, igualdade, subconjunto, disjunção, união, interseção e diferença.
+Critérios de aceitação: Ignore repetições e ordem na igualdade. Na diferença, mantenha os elementos do primeiro ausentes no segundo. O conjunto vazio é subconjunto de qualquer conjunto.
+
+RF08 — Classificação de triângulos
+Entrada e condições: Três comprimentos reais.
+Comportamento: O classificador deve responder separadamente se os lados formam triângulo equilátero, isósceles ou escaleno.
+Critérios de aceitação: Exija lados positivos e soma de cada par maior ou igual ao terceiro. Para lados inválidos, as três respostas são falsas. Equilátero tem três iguais, isósceles pelo menos dois iguais e escaleno três diferentes.
+
+RF09 — Consulta por máscara de alergias
+Entrada e condições: Pontuação inteira não negativa e item a consultar.
+Comportamento: O componente deve identificar se um item está presente na pontuação e listar todos os itens reconhecidos presentes.
+Critérios de aceitação: Use os valores ovos 1, amendoim 2, frutos do mar 4, morango 8, tomate 16, chocolate 32, pólen 64 e gatos 128. Cada valor corresponde a um bit. Ignore bits de maior valor.
+
+RF10 — Conta bancária concorrente
+Entrada e condições: Pedidos de abertura, fechamento, depósito, saque e consulta de saldo numa conta.
+Comportamento: A conta deve abrir ou reabrir com saldo zero, atualizar o saldo em depósitos e saques e permitir transações concorrentes sem perder atualizações.
+Critérios de aceitação: Rejeite abrir conta já aberta, fechar conta inativa, movimentar ou consultar conta inativa, quantias negativas e saques acima do saldo. Operações rejeitadas preservam o estado.
+
+RF11 — Árvore binária de busca
+Entrada e condições: Sequência de inteiros a inserir e valor a pesquisar.
+Comportamento: A árvore deve inserir valores, permitir a busca e devolver todos os elementos em ordem crescente.
+Critérios de aceitação: Em cada nó, os valores menores ou iguais seguem à esquerda e os maiores à direita. A saída ordenada conserva as repetições.
+
+RF12 — Consulta de matriz
+Entrada e condições: Texto retangular de números inteiros separados por espaços, com uma linha por quebra de linha; índice válido a partir de 1.
+Comportamento: O componente deve devolver a linha ou a coluna solicitada.
+Critérios de aceitação: Na linha, preserve a ordem da esquerda para a direita. Na coluna, leia de cima para baixo. Aceite matrizes retangulares e números com mais de um algarismo.
+
+RF13 — Sequência de gestos
+Entrada e condições: Inteiro de 0 a 31.
+Comportamento: O decodificador deve produzir a lista de gestos determinada pelos cinco bits menos significativos.
+Critérios de aceitação: Os bits de pesos 1, 2, 4 e 8 selecionam, nessa ordem, wink, double blink, close your eyes e jump. O bit 16 inverte a lista selecionada. Sem gestos selecionados, devolva lista vazia.
+
+RF14 — Normalização de telefone
+Entrada e condições: Texto com um número do plano norte-americano de numeração.
+Comportamento: O normalizador deve devolver os dez dígitos nacionais de um telefone válido ou sinalizar erro.
+Critérios de aceitação: Aceite espaços, pontos, hífens, parênteses e prefixo internacional +1. Se houver onze dígitos, o primeiro deve ser 1 e deve ser removido. Após a limpeza, o primeiro e o quarto dígitos devem estar entre 2 e 9. Rejeite letras, símbolos alheios e comprimentos inválidos.
+
+RF15 — Numeração romana
+Entrada e condições: Inteiro de 1 a 3999.
+Comportamento: O conversor deve devolver o numeral romano correspondente em letras maiúsculas.
+Critérios de aceitação: Use I, V, X, L, C, D e M e a notação subtrativa convencional com IV, IX, XL, XC, CD e CM. Represente milhares, centenas, dezenas e unidades na ordem usual.
+
+RF16 — Delimitadores balanceados
+Entrada e condições: Texto arbitrário, inclusive vazio.
+Comportamento: O verificador deve informar se parênteses, colchetes e chaves estão corretamente balanceados e aninhados.
+Critérios de aceitação: Cada fechamento deve corresponder à abertura pendente mais recente. Ao fim, todas as aberturas devem estar fechadas. Ignore os demais caracteres.
+
+RF17 — Verificação ISBN-10
+Entrada e condições: Texto possivelmente separado por hífens.
+Comportamento: O verificador deve retornar um booleano que indique se o ISBN-10 é válido.
+Critérios de aceitação: Descartados os hífens, exija dez posições. As nove primeiras são dígitos e a última admite também X maiúsculo, com valor 10. A soma ponderada pelos pesos decrescentes de 10 a 1 deve ser divisível por 11. Rejeite outros caracteres.
+
+RF18 — Detecção de pangrama
+Entrada e condições: Frase de texto.
+Comportamento: O verificador deve indicar se todas as 26 letras do alfabeto inglês aparecem ao menos uma vez.
+Critérios de aceitação: Trate maiúsculas e minúsculas como equivalentes. Dígitos, pontuação e espaços não contribuem para a cobertura.
+
+RF19 — Detecção de isograma
+Entrada e condições: Palavra ou expressão com letras do alfabeto inglês, espaços e hífens.
+Comportamento: O verificador deve indicar se nenhuma letra aparece mais de uma vez.
+Critérios de aceitação: Compare letras sem distinguir caixa. Espaços e hífens podem repetir. O texto vazio satisfaz a condição.
+
+RF20 — Diferença de quadrados
+Entrada e condições: Inteiro positivo n, com resultados representáveis pela implementação.
+Comportamento: O componente deve fornecer o quadrado da soma de 1 até n, a soma dos quadrados nesse intervalo e a diferença entre esses dois resultados.
+Critérios de aceitação: Inclua n em ambas as somas e subtraia a soma dos quadrados do quadrado da soma.
+
+RF21 — Grãos no tabuleiro
+Entrada e condições: Número inteiro da casa em um tabuleiro de 64 casas ou pedido de total.
+Comportamento: O componente deve calcular a quantidade de grãos na casa e o total de todo o tabuleiro com precisão inteira exata.
+Critérios de aceitação: A primeira casa tem um grão e cada casa seguinte tem o dobro da anterior. Sinalize erro se a casa estiver fora de 1 a 64. O total deve incluir as 64 casas.
+
+RF22 — Classificação por divisores
+Entrada e condições: Número inteiro.
+Comportamento: O classificador deve indicar se um inteiro positivo é perfeito, abundante ou deficiente.
+Critérios de aceitação: Some seus divisores positivos próprios, excluindo o próprio número. Compare a soma com a entrada: igualdade indica perfeito, soma maior indica abundante, soma menor indica deficiente. Rejeite zero e números negativos.
+
+RF23 — Fatoração prima
+Entrada e condições: Inteiro positivo.
+Comportamento: O componente deve devolver a lista ordenada dos fatores primos do número.
+Critérios de aceitação: Preserve multiplicidades. Para 1, devolva lista vazia. Para cada entrada maior que 1, o produto dos fatores deve recompor o número.
+
+RF24 — Sons por divisibilidade
+Entrada e condições: Inteiro positivo.
+Comportamento: O conversor deve devolver uma cadeia determinada pela divisibilidade por 3, 5 e 7.
+Critérios de aceitação: Acrescente Pling para 3, Plang para 5 e Plong para 7, nessa ordem, para todos os divisores aplicáveis. Se nenhum se aplicar, devolva a representação decimal da entrada.
+
+RF25 — Codificação de repetições
+Entrada e condições: Texto de letras latinas maiúsculas ou minúsculas e espaços em branco, ou texto já codificado nesse formato.
+Comportamento: O componente deve codificar grupos consecutivos de caracteres iguais e decodificar o texto resultante.
+Critérios de aceitação: Anteponha a contagem decimal ao caractere apenas quando a sequência tiver mais de uma ocorrência. Preserve caixa e espaços. A decodificação deve reconstruir exatamente o texto original, inclusive o vazio.
+
+RF26 — Subcadeias de dígitos
+Entrada e condições: Cadeia de dígitos e comprimento inteiro n.
+Comportamento: O extrator deve devolver todas as subcadeias contíguas de comprimento n na ordem em que aparecem.
+Critérios de aceitação: Inclua sobreposições, repetições e zeros iniciais. Sinalize erro para cadeia vazia, n menor ou igual a zero ou n maior que o comprimento da cadeia.
+
+RF27 — Soma de múltiplos distintos
+Entrada e condições: Lista de fatores inteiros não negativos e limite superior não negativo.
+Comportamento: O componente deve somar os múltiplos positivos de pelo menos um fator que sejam estritamente menores que o limite.
+Critérios de aceitação: Conte valores comuns a vários fatores uma só vez. Zero como fator não acrescenta valor. Se não houver múltiplos positivos elegíveis, a soma é zero.
+
+RF28 — Contagem de nucleotídeos
+Entrada e condições: Texto representando uma sequência de DNA.
+Comportamento: O contador deve fornecer as quantidades de A, C, G e T.
+Critérios de aceitação: Informe as quatro contagens, inclusive as iguais a zero. Para sequência vazia, todas são zero. Sinalize erro se algum caractere estiver fora do alfabeto A, C, G e T.
+
+RF29 — Transcrição de sequência
+Entrada e condições: Cadeia formada pelas letras A, C, G e T.
+Comportamento: O conversor deve produzir a sequência de RNA complementar, preservando a ordem das posições.
+Critérios de aceitação: Substitua G por C, C por G, T por A e A por U. A cadeia vazia produz uma cadeia vazia.
+
+RF30 — Pontuação em dardos
+Entrada e condições: Coordenadas reais x e y de um lançamento em relação ao centro do alvo.
+Comportamento: O componente deve calcular a pontuação conforme a distância ao centro.
+Critérios de aceitação: Até raio 1, atribua 10 pontos. Acima de 1 até 5, atribua 5. Acima de 5 até 10, atribua 1. Acima de 10, atribua zero. Cada circunferência pertence à faixa interna correspondente.
